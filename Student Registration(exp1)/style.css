@@ -1,0 +1,17 @@
+h2 {
+font-size: 26px;
+letter-spacing: 1px;
+}
+
+input[type="submit"] {
+background-color: #8e5bb7;
+color: white;
+border: none;
+padding: 10px 30px;
+border-radius: 8px;
+cursor: pointer;
+}
+
+input[type="submit"]:hover {
+background-color: #593078;
+}

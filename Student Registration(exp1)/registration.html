@@ -1,0 +1,139 @@
+<!DOCTYPE html><html>
+<head>
+    <title>Student Registration Form</title><!-- External CSS -->
+<link rel="stylesheet" href="style.css">
+
+<!-- Internal CSS -->
+<style>
+    body {
+        background-color: #eee7fa;
+        font-family: Arial;
+    }
+
+    form {
+        background-color: white;
+        width: 400px;
+        margin: auto;
+        padding: 20px;
+        border: 2px solid #9b72cf;
+        border-radius: 15px;
+    }
+
+    input, select, textarea {
+        padding: 8px;
+        margin: 5px;
+        border: 1px solid #b49ad8;
+        border-radius: 6px;
+    }
+
+    #message {
+        text-align: center;
+        color: purple;
+        font-weight: bold;
+    }
+</style>
+
+</head><body><h2 style="text-align:center; color:#7139a5;">
+    Student Registration Form
+</h2>
+
+<form onsubmit="showMessage(event)">
+
+    First Name:
+    <input type="text" required>
+    <br><br>
+
+    Middle Name:
+    <input type="text">
+    <br><br>
+
+    Last Name:
+    <input type="text" required>
+    <br><br>
+
+    Date of Birth:
+    <input type="date">
+    <br><br>
+
+    Address:
+    <textarea></textarea>
+    <br><br>
+
+    Mobile Number:
+    <input type="tel">
+    <br><br>
+
+    Branch:
+    <select required>
+        <option value="">Select Branch</option>
+        <option>Computer Science</option>
+        <option>Information Technology</option>
+        <option>Mechanical</option>
+        <option>Civil</option>
+        <option>ENTC</option>
+    </select>
+    <br><br>
+
+    College Name:
+    <select required>
+        <option value="">Select College</option>
+        <option>Government College of Engineering,Karad</option>
+        <option>DYPET,Kolhapur</option>
+        <option>DYPSEM,Kolhapur</option>
+        <option>KIT</option>
+        <option>RIT</option>
+        <option>Other</option>
+
+    </select>
+    <br><br>
+
+    Year:
+    <select required>
+        <option value="">Select Year</option>
+        <option>First Year</option>
+        <option>Second Year</option>
+        <option>Third Year</option>
+        <option>Final Year</option>
+    </select>
+    <br><br>
+
+    Gender:
+    <input type="radio" name="gender" required> Male
+    <input type="radio" name="gender"> Female
+    <input type="radio" name="gender"> Other
+    <br><br>
+
+    Technical Skills:
+    <br>
+    <input type="checkbox"> HTML
+    <input type="checkbox"> CSS
+    <input type="checkbox"> Java
+    <input type="checkbox"> Python
+    <br><br>
+
+    <input type="submit" value="Submit">
+
+</form>
+
+<p id="message"></p>
+
+<script>
+    console.log("Hello");
+    console.log("Welcome to Student Registration Form");
+
+    function showMessage(event) {
+        event.preventDefault();
+
+        console.log("Registration Done Successfully!");
+
+        document.getElementById("message").innerHTML =
+        "Registration Done Successfully!";
+    }
+</script>
+<script>
+console.log("Hello");
+console.log("Welcome to Student Registration Form);
+console.log("Registration done Successfully);
+</script>
+</body>
+</html>
